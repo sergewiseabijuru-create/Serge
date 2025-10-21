@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <title>Cunda fashion collection</title>
+    <meta name="description" content="Cunda Fashion Collection - Trendy and stylish clothing for men, women, and kids. Explore our exclusive fashion collections.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      position: relative;
+      height: 600px;
+      overflow: hidden;
+    }
+
+    .hero {
+      position: relative;
+      height: 100%;
+      width: 100%;
+    }
+
+    .background-video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      position: relative;
+      z-index: 1;
+    
+    }
+
+    .logo {
+      height: 120px;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color:#f9f9f9;
+      font-weight: 600;
+    }
+    .tagline {
+  font-family: 'Playfair Display', serif;
+  color: gold;
+  font-size: 40px;
+  padding-top: 300px;
+  padding-left: 2px;
+  font-style:italic;
+  text-shadow:darkgoldenrod;
+} 
+  .content {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 40px;
+  background-color: #f9f9f9;
+  }
+  .mission {
+    max-width: 800px;
+      margin: 20px;
+      padding: 30px;
+      background-color:white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  .mission:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+  .container {
+      max-width: 800px;
+      margin: 20px;
+      padding: 30px;
+      background-color:white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.images {
+  display: flex;
+  justify-content: space-around;
+  gap: 8px;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  }
+#clothes {
+  margin-left: 20px;
+
+} 
+#about {
+  margin-left: 50px;
+}
+#talk {
+  margin-left: 40px;
+}
+.core {
+ display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 40px;
+  background-color: #f9f9f9; 
+}
+#value:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+#mark {
+  text-align: center;
+}
+#value {
+ max-width: 300px;
+ padding: 30px;
+ background-color:whitesmoke;
+ border-radius: 10px;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+#cat {
+  text-align: center;
+}
+#clothes:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+#back:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+#close:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease; 
+}
+.kim {
+  text-align: center;
+}
+
+.opportunities {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 40px;
+  background-color: #f9f9f9; 
+}
+#wee {
+ max-width: 300px;
+ padding: 30px;
+ background-color:whitesmoke;
+ border-radius: 10px;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+#wee:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+#tail {
+ max-width: 300px;
+ padding: 30px;
+ background-color:whitesmoke;
+ border-radius: 10px;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+#tail:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+#ment {
+ max-width: 300px;
+ padding: 30px;
+ background-color:whitesmoke;
+ border-radius: 10px;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+#ment:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.support {
+  margin-left: 100px;
+}
+button {
+  background-color: black;
+  color: #f9f9f9;
+  padding: 18px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+#bot:hover {
+  background-color:dodgerblue;
+}
+
+
+footer {
+  height: 400px;
+  background-color:rgba(179, 165, 165, 0.516)
+}
+#close {
+  margin-top: 20px;
+}
+.back {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 40px;
+}
+#transform {
+ max-width: 300px;
+ padding: 30px;
+}
+#contact {
+  margin-top: 50px;
+}
+#meme:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.fashion {
+  display: flex;
+  justify-content: space-around;
+}
+.face {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 40px;
+}
+#name {
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: blue;
+}
+#name:hover {
+  box-shadow: blue;
+  background-color: darkgray;
+}
+#email {
+  margin-top: 30px;
+  padding: 10px;
+  border-radius: 12px;
+}
+#email:hover {
+  box-shadow: blue;
+  background-color: darkgray;
+}
+#items {
+  margin-top: 30px;
+  padding: 10px;
+  border-radius: 12px;
+}
+#items:hover {
+  box-shadow: blue;
+  background-color: darkgray;
+}
+</style>
+
+  </style>
+  </head>
+    <header>
+        <section class="hero">
+  <video class="background-video" autoplay muted loop>
+    <source src="cundahouse.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+   </video>
+      <nav>
+        <img src="logo.png" alt="Cunda Fashion Logo" class="logo" />
+        <div class="nav-links">
+         <a href="cunda.html">Home</a>
+         <a href="#about">About</a>
+         <a href="#fashion">Fashion</a>
+         <a href="#team">Store</a>
+         <a href="#contact">Join us</a>
+         <a href="#returns">Location</a>
+         <div>
+           <p class="tagline">"Dress Rwanda. Impress the World."</p>
+         </div>
+        </div>
+      </nav>
+    </header>
+  <body>
+    <section class="images">
+      <div id="clothes">
+        <img src="mh.webp"width="300"height="420"style="border-radius: 20px;"/>
+      </div>
+      <div id="back">
+       <img src="ki.webp"width="300"height="420" style="border-radius: 20px;"/>
+       </div>
+      <div id="close">
+        <img src="vb.webp"width="300"height="420" style="border-radius: 20px;"/>
+      </div> 
+      <div id="meme">
+        <img src="mn.webp"width="300"height="420" style="border-radius: 20px;"/>
+      </div>
+    </section>
+    <h1 id="about">About us</h1>
+   <section class="content">
+    <div class="container">
+  <h2 id="cat">Our Vision</h2>
+  <p>At Cunda Fashion House, we envision a future where Rwandan fashion leads the global stage with pride and authenticity. Rooted in our rich culture and crafted by local talent, every piece we design celebrates the spirit of “Made in Rwanda.” We aim to empower individuals to express themselves boldly through garments that blend tradition, innovation, and elegance. Our collections are more than clothing—they’re a movement of identity, creativity, and national pride. With every stitch, we elevate Rwanda’s story, proving that style born here can inspire the world. 
+  </p></div>
+  <div class="mission">
+    <h2>Mission of Cunda Fashion Shop</h2>
+     <p>To elevate Rwandan identity through fashion by crafting high-quality, culturally inspired garments that celebrate local craftsmanship, empower artisans, and promote Rwanda’s creative economy on the global stage.
+        We are committed to transforming traditional aesthetics into modern elegance, fostering pride in Made in Rwanda products, and creating sustainable opportunities for youth, women, and local communities through fashion innovation and digital storytelling.</p>
+      </div>
+</section>
+<section class="core">
+<div id="talk">
+<img src="waaaaa.jpg"width="800"height="600" style="border-radius: 30px;"/>
+</div>
+<div id="value">
+ <h2>Our core values</h2>
+ <h3 id="mark">Empowerment</h3>
+  <p>We are committed to equipping single mothers with confidence, skills, and financial independence through tailoring training and mentorship.</p>
+  <h3 id="mark">Sustainability</h3>
+  <p>We are committed to attaining a self-sustaining model that will also allow us to expand our impact.</p>
+  <h3 id="mark">Excellence</h3>
+  <p>We aim to maintain high standards in tailoring craftmanship and product quality to ensure long-term success.</p>
+</div>
+</section>
+<section class="kim">
+<h1>Our Programs</h1>
+<p>Transforming lives through professional tailoring skills and sustainable employment opportunities for single mothers.</p>
+</section>
+<section class="opportunities">
+  <div id="wee">
+    <h3>Employment Opportunities</h3>
+    <p>We connect mothers to job prospects within Cunda and beyond, fostering sustainable livelihoods and growth.</p>
+    <img src="weeeee.jpg"width="300"/>
+  </div>
+  <div id="tail">
+    <h3>Tailoring Skills Training</h3>
+    <p>Our program equips single mothers with essential tailoring skills for better employment opportunities and independence.</p>
+    <img src="tailor.webp"width="300"/>
+  </div>
+  <div id="ment">
+    <h3>Mentorship Program</h3>
+    <p>We connect single mothers to experience mentors in various fields  to provide ongoing support, guidance, and encouragement.</p>
+    <img src="wnnn.jpg"width="300"/>
+  </div>
+</section>
+ <h1 id="fashion">Fashion</h1>
+<section class="fashion">
+  <div>
+    <img src="fa.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+  <div>
+    <img src="fd.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+  <div>
+    <img src="fe.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+  <div>
+    <img src="fg.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+</section>
+<section class="face">
+  <div>
+    <img src="fh.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+  <div>
+    <img src="fm.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+  <div>
+    <img src="fn.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+  <div>
+    <img src="fs.webp"width="350"height="420" style="border-radius: 15px;"/>
+  </div>
+</section>
+<section class="support">
+  <h1>Support us</h1>
+  <div>
+    <button id="bot">Shop with us</button>
+  </div>
+</section>
+<footer class="back">
+  <div id="transform">
+  <img src="logo.png" width="300" height="200"/>
+  <p>Transforming lives through skill development and opportunity.</p>
+  <p>Powered by serge.ltd</p>
+  <p>&copy;CUNDA.2026 Alright reserved</p>
+  </div>
+  <div id="contact">
+    <h3>contact us</h3>
+    <p>cunda@b2serve.org </p>
+    <p>+(250)79 545-5214</p>
+
+  </div>
+  <div>
+  <form>
+    <label for="name">Name</label>
+    <input id="name"type="text">
+    </form>
+    <form>
+    <label for="email">Email</label>
+    <input id="email"type="email">
+  </form>
+  <form>
+    <label for="items">Items</label>
+    <input id="items"type="text">
+    <option>shirts</option>
+    <option>trouser</option>
+    <option>shoes</option>
+  </form>
+  </div>
+</footer>
+ 
+  </body>
+</html>
